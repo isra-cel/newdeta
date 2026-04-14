@@ -38,7 +38,7 @@ export default async function users(){
           id="id"
           name="id"
           defaultValue={user.id}
-          type="hidden"
+          type="hissen"
           />
           <Input
           className="mb-4"
